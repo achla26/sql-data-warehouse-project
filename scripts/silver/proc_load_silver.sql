@@ -233,7 +233,7 @@ BEGIN
             WHEN UPPER(TRIM(gen)) IN ('F', 'FEMALE') THEN 'Female'
             WHEN UPPER(TRIM(gen)) IN ('M', 'MALE') THEN 'Male'
             ELSE 'n/a'
-        END AS bdate
+        END AS gen
     FROM bronze.erp_cust_az12;
     
     end_time := NOW();
@@ -271,7 +271,7 @@ BEGIN
     start_time := NOW();
 
     RAISE NOTICE '================================================';
-    RAISE NOTICE '>> Truncating Table: silver.erp_lerp_px_cat_g1v2oc_a101';
+    RAISE NOTICE '>> Truncating Table: silver.erp_px_cat_g1v2';
     TRUNCATE TABLE silver.erp_px_cat_g1v2;
     RAISE NOTICE '================================================';
 

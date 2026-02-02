@@ -40,7 +40,7 @@ CREATE TABLE silver.crm_prd_info (
     dwh_create_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-ALTER TABLE crm_prd_info ADD COLUMN cat_id VARCHAR(50)
+ALTER TABLE silver.crm_prd_info ADD COLUMN IF NOT EXISTS cat_id VARCHAR(50);
 
 -- Table 3: Sales Details
 DROP TABLE IF EXISTS silver.crm_sales_details CASCADE;
